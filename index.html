@@ -47,7 +47,6 @@
       margin: 0 auto;
     }
 
-    /* Header / Navbar */
     header {
       background-color: var(--surface);
       border-bottom: 1px solid var(--border);
@@ -89,7 +88,6 @@
       color: var(--accent);
     }
 
-    /* Hero */
     .hero {
       background: linear-gradient(135deg, var(--primary) 0%, var(--primary-light) 100%);
       color: #ffffff;
@@ -160,7 +158,6 @@
       background-color: rgba(255, 255, 255, 0.1);
     }
 
-    /* Secciones */
     section {
       padding: 4.5rem 0;
     }
@@ -181,7 +178,6 @@
       color: var(--muted);
     }
 
-    /* Grid de servicios */
     .grid {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
@@ -224,7 +220,6 @@
       margin-bottom: 0.4rem;
     }
 
-    /* Metodología */
     .steps-section {
       background-color: var(--surface);
       border-top: 1px solid var(--border);
@@ -245,7 +240,6 @@
       margin-bottom: 0.85rem;
     }
 
-    /* Contacto */
     .contact-box {
       background-color: var(--surface);
       border: 1px solid var(--border);
@@ -280,8 +274,150 @@
       color: var(--muted);
     }
 
-    /* Footer */
     footer {
       background-color: var(--primary);
       color: #cbd5e1;
-      
+      text-align: center;
+      padding: 1.75rem 0;
+      font-size: 0.9rem;
+    }
+
+    @media (max-width: 640px) {
+      .hero {
+        padding: 3.5rem 0;
+      }
+      .contact-box {
+        padding: 1.75rem 1.25rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="container nav">
+      <a href="#inicio" class="logo">Asesoría Tributaria <span>CR</span></a>
+      <nav class="nav-links">
+        <a href="#servicios">Servicios</a>
+        <a href="#metodologia">Metodología</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero" id="inicio">
+    <div class="container hero-content">
+      <span class="badge">Costa Rica · Contabilidad, Fiscal y Auditoría</span>
+      <h1>Cumplimiento tributario y orden financiero para su empresa</h1>
+      <p>
+        Acompañamiento profesional en declaraciones de IVA, Impuesto sobre las Utilidades,
+        revisión contable y auditoría preventiva para pymes y profesionales independientes.
+      </p>
+      <div class="btn-group">
+        <a href="#contacto" class="btn btn-primary">Solicitar consulta inicial</a>
+        <a href="#servicios" class="btn btn-outline">Ver servicios</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="servicios">
+    <div class="container">
+      <div class="section-header">
+        <h2>Servicios especializados</h2>
+        <p>Soluciones claras y alineadas con la normativa tributaria vigente en Costa Rica para reducir riesgos y optimizar su gestión.</p>
+      </div>
+
+      <div class="grid">
+        <div class="card">
+          <h3>Asesoría Fiscal y Tributaria</h3>
+          <p>Cumplimiento oportuno ante la Administración Tributaria y planificación fiscal preventiva.</p>
+          <ul>
+            <li>Declaraciones mensuales de IVA (Ley 6826)</li>
+            <li>Impuesto sobre las Utilidades (Ley 7092)</li>
+            <li>Pagos parciales trimestrales y retenciones</li>
+            <li>Revisión de gastos deducibles y créditos fiscales</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3>Auditoría y Revisión Preventiva</h3>
+          <p>Diagnóstico objetivo de sus registros para detectar inconsistencias antes de una fiscalización.</p>
+          <ul>
+            <li>Auditoría interna y de cumplimiento</li>
+            <li>Conciliación entre facturación electrónica y contabilidad</li>
+            <li>Evaluación de controles internos y procesos</li>
+            <li>Informes de hallazgos y plan de acción</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3>Contabilidad Empresarial</h3>
+          <p>Información financiera ordenada y oportuna para la toma de decisiones de su negocio.</p>
+          <ul>
+            <li>Registro contable mensual y cierres fiscales</li>
+            <li>Estados financieros básicos y análisis</li>
+            <li>Control de bancos, cuentas por cobrar y pagar</li>
+            <li>Acompañamiento para pymes e independientes</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="metodologia" class="steps-section">
+    <div class="container">
+      <div class="section-header">
+        <h2>¿Cómo trabajamos?</h2>
+        <p>Un proceso transparente, confidencial y enfocado en resultados medibles.</p>
+      </div>
+
+      <div class="grid">
+        <div class="card">
+          <div class="step-number">1</div>
+          <h3>Diagnóstico inicial</h3>
+          <p>Revisamos la situación fiscal y contable actual de su actividad para identificar prioridades y riesgos inmediatos.</p>
+        </div>
+        <div class="card">
+          <div class="step-number">2</div>
+          <h3>Plan de trabajo</h3>
+          <p>Definimos el alcance, los entregables, el calendario de declaraciones y los canales seguros para compartir documentación.</p>
+        </div>
+        <div class="card">
+          <div class="step-number">3</div>
+          <h3>Acompañamiento continuo</h3>
+          <p>Ejecutamos las revisiones o declaraciones periódicas con reportes claros para que usted mantenga el control en todo momento.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contacto">
+    <div class="container">
+      <div class="contact-box">
+        <h2>Hablemos sobre su situación fiscal</h2>
+        <p>
+          Escríbanos para coordinar una sesión de diagnóstico o solicitar una cotización según el tamaño y las necesidades de su operación.
+        </p>
+        <div class="contact-methods">
+          <a href="mailto:contacto@tu-correo.com?subject=Consulta%20de%20Asesor%C3%ADa%20Tributaria" class="btn btn-primary">
+            Enviar correo
+          </a>
+          <a href="https://wa.me/50600000000?text=Hola,%20me%20interesa%20informaci%C3%B3n%20sobre%20sus%20servicios%20de%20asesor%C3%ADa%20tributaria." target="_blank" rel="noopener noreferrer" class="btn btn-outline" style="color: var(--primary); border-color: var(--primary);">
+            Escribir por WhatsApp
+          </a>
+        </div>
+        <p class="contact-note">
+          Confidencialidad garantizada. No envíe información sensible ni credenciales por este medio sin acuerdo previo.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <p>&copy; 2026 Asesoría Tributaria CR · Costa Rica. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
